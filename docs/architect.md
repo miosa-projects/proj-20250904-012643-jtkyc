@@ -1,0 +1,1 @@
+Architecture design for: Build a simple React todo list app with add, delete, and mark complete functionality. Include a Node.js backend API.
